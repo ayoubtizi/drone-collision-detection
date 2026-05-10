@@ -1,4 +1,4 @@
-# drone-collision-detection
+# Drone-collision-detection
 Efficient pointer-based collision detection for large drone fleets
 
 ## Overview
